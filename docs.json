@@ -62,6 +62,7 @@
                 "expanded": false,
                 "pages": [
                   "app/conoce-el-conciliador",
+                  "app/conecta-tu-banco-via-nss",
                   "app/conectar-banco-fintoc",
                   "app/importa-una-cartola",
                   "app/concilia-con-sugerencias",
