@@ -6,7 +6,7 @@ icon: "compass"
 iconType: "light"
 keywords: ["conciliador", "conciliación bancaria", "finanzas", "resumen", "bancos y movimientos", "movimientos", "cuentas por cobrar", "cuentas por pagar", "otros ingresos", "gastos", "registro de ventas", "registro de compras", "contabilidad", "reportes", "informes contables"]
 pantallas: ["/reconciliation", "/reconciliation/bank/movements", "/reconciliation/bank/accounts", "/reconciliation/inflows/sales", "/reconciliation/inflows/other-incomes", "/reconciliation/outflows/purchases", "/reconciliation/outflows/expenses", "/accounting/reports", "/accounting/reports/:id"]
-app_al: "2026-12-21"
+app_al: "2026-12-28"
 ---
 
 <video
@@ -28,7 +28,7 @@ El Conciliador cruza los movimientos de tu banco con tus facturas, gastos e ingr
 
 | Ventana | Qué encuentras |
 | --- | --- |
-| Resumen | El resumen de tu empresa: el saldo de tu cuenta corriente, lo que tienes por cobrar y por pagar, cuántos días tardan tus clientes en pagarte, tus ingresos y egresos, el resultado operacional, el flujo de caja y quiénes te deben. |
+| Resumen | El resumen de tu empresa: el saldo de tu cuenta corriente, lo que tienes por cobrar y por pagar, cuántos días tardan tus clientes en pagarte, tus ingresos y egresos, el resultado operacional, quiénes te deben y, al final, el flujo de caja. |
 | Bancos y movimientos › Movimientos | Cada cargo y abono de tus cuentas, con su estado de conciliación. |
 | Bancos y movimientos › Cuentas | Tus cuentas conectadas, con su saldo y su última sincronización. Desde aquí conectas tu banco. |
 | Cuentas por cobrar › Registro de Ventas | Las facturas y boletas que emites, tal como están en el SII, y cuáles ya se pagaron en tu banco. |
@@ -44,6 +44,7 @@ Cada movimiento y cada documento muestra su estado:
 - **Conciliar**: todavía no tiene nada asociado.
 - **Parcial**: está cruzado solo en parte; debajo ves el saldo pendiente.
 - **Antes del inicio**: vencía antes de la fecha en que empezaste a conciliar. No cuenta como pendiente, pero igual puedes conciliarlo.
+- **No incluido**: una compra que se dejó fuera. No cuenta como pendiente. Lo explica [Revisa tus cuentas por cobrar y por pagar](/app/revisa-tus-cuentas-por-cobrar-y-por-pagar).
 
 Si tu empresa tiene una fecha de inicio de conciliación, ves «Conciliando desde el…» bajo los totales de lo pendiente y al pasar el cursor por el porcentaje conciliado, y la pestaña **Antes del inicio** en **Movimientos** y en los cuatro registros.
 
@@ -52,7 +53,9 @@ Si tu empresa tiene una fecha de inicio de conciliación, ves «Conciliando desd
 </Tip>
 
 <Note>
-  En Resumen, la proyección del flujo de caja está en beta: estima los próximos tres meses con lo que tienes por cobrar y por pagar, según su fecha de vencimiento.
+  En Resumen, la proyección del flujo de caja está en beta: estima los próximos tres meses con lo que tienes por cobrar y por pagar, según su fecha de vencimiento. Las remuneraciones, el F29 y Previred que aún no se emiten se estiman con el promedio de los últimos tres meses.
+
+  Si tus cuentas corrientes no tienen movimientos en los últimos 12 meses, ahí ves un aviso con el botón **Ir a Cuentas**, para conectar una cuenta o importar cartolas.
 </Note>
 
 Si NSS activó el **Estado de resultados** para tu empresa y tienes el permiso **Contabilidad**, lo ves como una fila más de **Finanzas**, y desde la tarjeta **Resultado Operacional** de Resumen llegas con **Ver estado de resultados**. Lo explica [Revisa tu estado de resultados](/app/revisa-tu-estado-de-resultados).

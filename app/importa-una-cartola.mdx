@@ -4,9 +4,9 @@ description: "Si prefieres no conectar tu banco, sube la cartola en PDF y la App
 public: true
 icon: "upload"
 iconType: "light"
-keywords: ["cartola", "cartolas", "subir cartola", "importar cartola", "cartola bancaria", "sin conectar el banco", "cuenta manual", "pdf", "mt940", "movimientos", "bancos y movimientos", "ya importado", "saldo de la cartola", "conciliador"]
+keywords: ["cartola", "cartolas", "subir cartola", "importar cartola", "cartola bancaria", "sin conectar el banco", "cuenta manual", "pdf", "mt940", "movimientos", "bancos y movimientos", "ya importado", "saldo de la cartola", "bci", "mis movimientos", "conciliador"]
 pantallas: ["/reconciliation/bank/accounts/:accountId/statement-imports/:importId"]
-app_al: "2026-12-22"
+app_al: "2026-12-28"
 ---
 
 <video
@@ -44,7 +44,7 @@ No necesitas conectar tu banco para usar el Conciliador. Creas una cuenta manual
 
 Al terminar ves **Cartola importada** y cuántos movimientos se crearon. Haz clic en **Ver cartola** para comparar línea por línea: a la izquierda está tu **Cartola** y a la derecha los **Movimientos creados**. Con **Descargar** bajas el archivo original.
 
-Repite el último paso cada mes. Si una cartola se cruza con otra que ya subiste, los movimientos repetidos aparecen como **Ya importado** y no se duplican.
+Repite el último paso cada mes. Si una cartola se cruza con otra que ya subiste, los movimientos repetidos aparecen como **Ya importado** y no se duplican. La App reconoce un movimiento repetido cuando coinciden la fecha, la descripción y el monto.
 
 ## Qué bancos puedes subir
 
@@ -53,6 +53,8 @@ Repite el último paso cada mes. Si una cartola se cruza con otra que ya subiste
 | Cuenta corriente | Banco de Chile, Banco Santander, Banco BCI, Banco BICE, BancoEstado, Banco Falabella, Banco Itaú y Scotiabank |
 | Tarjeta de crédito | Banco Santander, Banco BCI, Banco BICE, Banco Itaú y Tarjeta CMR |
 | Cuentas digitales y del extranjero | Global 66, Wise, PayPal, Payoneer, Airtm, Chase, mBank y Kredito |
+
+En una cuenta corriente en pesos de Banco BCI también sirve el PDF de «Mis movimientos» que bajas de su banca en línea, además de la cartola mensual.
 
 <Tip>
   El menú **Atajos**, arriba a la derecha, también tiene **Importar cartola**. Y si prefieres escribir los movimientos tú, usa **Agregar movimientos**: ingresas la fecha, la descripción y el cargo o el abono de cada fila, o pegas filas copiadas desde Excel.
