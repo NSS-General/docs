@@ -45,7 +45,10 @@
             "pages": [
               "index",
               "app/como-entrar-a-la-app",
-              "app/pregunta-a-nss-ai"
+              "app/trabaja-en-varias-pestanas",
+              "app/activa-la-verificacion-en-dos-pasos",
+              "app/pregunta-a-nss-ai",
+              "app/comenta-con-tu-equipo-nss"
             ]
           },
           {
@@ -68,7 +71,8 @@
                   "app/concilia-con-sugerencias",
                   "app/concilia-a-mano",
                   "app/revisa-tus-cuentas-por-cobrar-y-por-pagar",
-                  "app/respaldar-pago-sin-factura"
+                  "app/respaldar-pago-sin-factura",
+                  "app/revisa-tu-estado-de-resultados"
                 ]
               },
               {

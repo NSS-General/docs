@@ -6,7 +6,7 @@ icon: "file-circle-check"
 iconType: "light"
 keywords: ["previred", "formulario 50", "f50", "cotizaciones", "certificado de pago previred", "libro de remuneraciones", "impuestos mensuales", "detalle mensual"]
 pantallas: ["/tax/monthly/previred", "/tax/monthly/f50"]
-app_al: "2026-11-19"
+app_al: "2026-12-21"
 ---
 
 Previred y Formulario 50 son las dos pestañas que están al lado del Formulario 29. Cada una muestra el monto del mes, su estado y un historial con descargas.
@@ -26,11 +26,13 @@ Previred y Formulario 50 son las dos pestañas que están al lado del Formulario
     La tabla **Detalle Mensual Previred** tiene una fila por mes, con **Total**, **Estado** y las columnas **AFP**, **ISAPRE**, **FONASA**, **Mutualidad**, **Seg. Social** y **Otros**. **Detalle Mensual F50** muestra **Total**, **Estado**, **Base Imponible**, **Tasa** y **Multas e Intereses**.
   </Step>
   <Step title="Descarga y comenta">
-    En la columna **Descarga**, haz clic en **Descargas**. En Previred eliges **Certificado de Pago Previred** y, si tienes el permiso **Laboral**, también **Libro de Remuneraciones del mes**. En Formulario 50 eliges **Certificado de Declaración** o **Formulario Tributario Simplificado**. La columna **Comentarios** te deja escribir sobre ese mes.
+    En la columna **Descarga**, haz clic en **Descargas**. En Previred eliges **Certificado de Pago Previred** y, si tienes el permiso **Laboral**, también **Libro de Remuneraciones del mes**. En Formulario 50 eliges **Certificado de Declaración** o **Formulario Tributario Simplificado**. La columna **Comentarios** te deja escribir sobre ese mes. Cada archivo baja con un nombre que dice qué es, de qué período y de qué empresa.
   </Step>
 </Steps>
 
-Los estados de Previred son **Pagado**, **Pendiente**, **Vencido**, **Sin movimiento** y **No disponible**. Los del Formulario 50 son **Pendiente**, **Procesando**, **Aceptado** y **Sin movimiento**.
+Los estados de Previred son **Pagado**, **Pendiente**, **Vencido** y **No disponible**. Los del Formulario 50 son **Pendiente**, **Procesando** y **Aceptado**. Si tu empresa tiene activa la integración con Previred o con el SII (para el Formulario 50), un mes que aún no se declara puede decir **Por declarar**. Pasada su fecha de vencimiento dice **Vencido**: en Previred, si ese mes hubo liquidaciones; en el Formulario 50, si el borrador que llegó desde el SII tiene un monto. Un mes sin movimiento queda sin insignia.
+
+Cuando la App conoce el día del pago, **Pagado** (Previred) y **Aceptado** (Formulario 50) llevan un ícono de calendario y, al pasar el cursor, dicen **Pagado el** con la fecha. En Previred ese día se lee del certificado de pago. Cuando se confirma el pago de cualquiera de los dos, llega un correo a las personas de tu empresa con el permiso **Impuestos**, administradores incluidos.
 
 ## Problemas frecuentes
 
@@ -40,6 +42,12 @@ Los estados de Previred son **Pagado**, **Pendiente**, **Vencido**, **Sin movimi
   </Accordion>
   <Accordion title="El botón Descargas está apagado o un documento aparece apagado">
     Ese documento todavía no está cargado para el mes.
+  </Accordion>
+  <Accordion title="Previred dice Pagado, pero el Certificado de Pago Previred está apagado">
+    El certificado llega con la sincronización diaria, un poco después del pago. Hasta entonces el documento queda apagado y es posible que no aparezca el día de pago.
+  </Accordion>
+  <Accordion title="No veo meses anteriores a la constitución de mi empresa">
+    La App no crea impuestos mensuales de meses previos a la constitución de la empresa, así que el historial parte desde ahí.
   </Accordion>
   <Accordion title="Dice «Aún no hay datos de impuestos mensuales»">
     Tus declaraciones aparecerán cuando estén disponibles.

@@ -5,6 +5,7 @@ public: true
 icon: "door-open"
 iconType: "light"
 pantallas: ["/dashboard"]
+app_al: "2026-12-21"
 ---
 
 <video
@@ -29,22 +30,25 @@ La App NSS reúne en un solo lugar los impuestos, la contabilidad, el equipo y l
   <Step title="Inicia sesión">
     En [app.nss.cl](https://app.nss.cl), escribe tu correo y tu contraseña y haz clic en **Iniciar sesión**.
 
-    También puedes usar **Entrar con Google** si tu cuenta de Google tiene el mismo correo con el que te invitamos.
+    También puedes usar **Entrar con Google** si tu cuenta de Google tiene el mismo correo con el que te invitamos, y Google lo tiene verificado.
+
+    Si activaste la verificación en dos pasos, la App te pide además un código. Lo explicamos en [Activa la verificación en dos pasos](/app/activa-la-verificacion-en-dos-pasos).
   </Step>
   <Step title="Recorre la App">
-    Al entrar ves **Inicio**, con el resumen de tu empresa: tus finanzas, los impuestos del mes y el costo de tu equipo. El menú de la izquierda se ordena en **Finanzas**, **Gestión** y **Configuración**, y **NSS AI** se abre desde arriba, junto al buscador:
+    Al entrar ves **Inicio**, con el resumen de tu empresa: tus finanzas, los impuestos del mes y el costo de tu equipo. El menú de la izquierda se ordena en **Finanzas**, **Gestión** y **Configuración**, y **NSS AI** se abre desde arriba, junto al buscador. Si eres trabajador y solo tienes acceso a lo tuyo, ves otro menú: lo explica [Entra a Mi información laboral](/app/entra-a-mi-informacion-laboral). Para tener varias páginas abiertas a la vez, mira [Trabaja en varias pestañas](/app/trabaja-en-varias-pestanas).
 
     | Sección | Qué encuentras |
     | --- | --- |
     | NSS AI | Hazle preguntas sobre tu empresa desde cualquier página: impuestos, sueldos y documentos. Ábrelo con el botón **NSS AI**, arriba, o con ⌘ J. |
-    | Finanzas | El Conciliador: el saldo de tus bancos, tus movimientos y lo que tienes por cobrar y por pagar. |
+    | Finanzas | El Conciliador, con **Resumen**, **Bancos y movimientos**, **Cuentas por cobrar** y **Cuentas por pagar**: el saldo de tus bancos, tus movimientos y lo que tienes por cobrar y por pagar. **Transferencias** y **Facturación** aparecen con la marca **Pronto**, salvo que NSS ya haya activado Facturación para tu empresa. |
+    | Estado de resultados | Dentro de **Finanzas**: tus ingresos, tus costos y tu resultado mes a mes. Aparece si tienes el permiso **Contabilidad** y NSS la activó para tu empresa. |
     | Contabilidad | Tus informes contables y financieros de cada mes. |
     | Impuestos | Tu F29, Previred y Formulario 50, los impuestos anuales y la patente municipal. |
     | Laboral | Tu equipo, liquidaciones, vacaciones y seguridad social. |
     | Empresa | La estructura de capital, los accionistas y la correspondencia que llega a tu empresa. |
     | Documentos | Los documentos de tu empresa, ordenados en un solo lugar. |
-    | Pagos a NSS | Tus facturas de NSS, métodos de pago y planes. |
-    | Usuarios | Invita a tu equipo y define qué puede ver cada persona. |
+    | Pagos a NSS | Tus facturas de NSS, para verlas y pagarlas, y tus planes. |
+    | Usuarios | Invita a tu equipo y define qué puede ver cada persona. Solo la ven los administradores de tu empresa. |
     | Tu equipo NSS | Las personas de NSS que trabajan con tu empresa. |
 
     <Note>
@@ -53,6 +57,16 @@ La App NSS reúne en un solo lugar los impuestos, la contabilidad, el equipo y l
   </Step>
 </Steps>
 
+## Atajos para agregar cosas
+
+Arriba a la derecha, en el encabezado, está el botón **Atajos**. Haz clic en él, o presiona la tecla **A** desde cualquier pantalla (si no estás escribiendo). Se abre un menú con lo que puedes hacer según tus permisos:
+
+- **Finanzas** (con el permiso **Conciliación**): **Agregar gasto**, **Agregar otro ingreso** y **Conectar banco**. Si tienes cuentas que cargas a mano, también ves **Importar cartola** y **Agregar movimientos**.
+- **Gestión** (con el permiso **Documentos**): **Subir documento**, que te lleva a **Documentos**.
+- **Configuración** (solo administradores): **Invitar usuario**, que abre la invitación en **Usuarios**.
+
+En la pantalla donde ya hay un botón para esa acción, el menú no la repite. Si no tienes ninguno de esos permisos, el botón no aparece.
+
 <Tip>
   La App también tiene modo oscuro. Haz clic en tu nombre, abajo a la izquierda, y elige **Claro**, **Oscuro** o **Sistema** en **Tema**.
 </Tip>
@@ -60,16 +74,19 @@ La App NSS reúne en un solo lugar los impuestos, la contabilidad, el equipo y l
 ## Problemas frecuentes
 
 <AccordionGroup>
+  <Accordion title="Veo «Sin Empresas Disponibles» o «Sin acceso»">
+    Tu usuario todavía no tiene una empresa o no tiene acceso a nada en ella. Pide a un administrador de tu empresa que revise tus permisos en **Usuarios**, o escríbele al equipo de NSS al correo que aparece en la pantalla. Desde esa pantalla puedes salir con **Cerrar sesión**.
+  </Accordion>
   <Accordion title="Mi invitación expiró">
     Abre el enlace de la invitación, ingresa el correo con el que te invitaron y te enviaremos un enlace nuevo para crear tu contraseña.
   </Accordion>
   <Accordion title="Olvidé mi contraseña">
-    En [app.nss.cl](https://app.nss.cl), haz clic en **¿Olvidaste la contraseña?** y escribe tu correo. Te enviaremos un enlace para crear una nueva; dura 15 minutos.
+    En [app.nss.cl](https://app.nss.cl), haz clic en **¿Olvidaste la contraseña?** y escribe tu correo. Te enviaremos un enlace para crear una nueva; dura 15 minutos. Al guardar tu contraseña nueva, la App cierra tus sesiones abiertas en otros dispositivos y te deja dentro en este.
   </Accordion>
   <Accordion title="Entrar con Google me dice que no encuentra mi usuario">
-    Entrar con Google solo funciona con el correo con el que te invitamos. Si usas otro, entra con tu correo y contraseña o pide a un administrador de tu empresa que te invite desde **Usuarios**.
+    La App muestra «No se encontró un usuario con ese correo electrónico». Entrar con Google solo funciona con el correo con el que te invitamos, y Google debe tenerlo verificado. Si usas otro, entra con tu correo y contraseña o pide a un administrador de tu empresa que te invite desde **Usuarios**.
   </Accordion>
   <Accordion title="No veo una sección">
-    Cada usuario ve las secciones que su empresa le habilitó. Pide a un administrador que revise tus permisos en **Usuarios**.
+    Cada usuario ve las secciones que su empresa le habilitó. Pide a un administrador que revise tus permisos en **Usuarios**. Esa sección la ven solo los administradores.
   </Accordion>
 </AccordionGroup>

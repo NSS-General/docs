@@ -6,24 +6,24 @@ icon: "users"
 iconType: "light"
 keywords: ["trabajadores", "acceso trabajadores", "invitar empleados", "mi información laboral", "liquidaciones", "sin correo", "activar acceso", "inscripción de trabajadores"]
 pantallas: ["/users/workers", "/employee-activation"]
-app_al: "2026-11-19"
+app_al: "2026-12-14"
 ---
 
 Cada trabajador con acceso entra a la App y ve solo su propia información en **Mi información laboral**: sus liquidaciones, sus vacaciones y sus documentos. Nunca ve datos de la empresa ni de otros trabajadores.
 
 <Info>
-  Pueden dar este acceso los administradores y las personas con el permiso **Laboral** o **Usuarios**. Quien solo tiene **Usuarios** no puede agregar correos a una ficha: esa opción pide **Laboral**.
+  El aviso y la invitación masiva los ven los administradores y las personas con el permiso **Laboral**. La pestaña **Trabajadores**, dentro de **Usuarios**, la ven solo los administradores.
 </Info>
 
 <Steps>
   <Step title="Mira el aviso">
-    Mientras falten trabajadores por invitar, arriba de la App ves **Tienes N empleados sin acceso al portal**, con cuántos ya tienen acceso. **Más información** abre **Activación de empleados**, que explica qué gana tu empresa.
+    Mientras falten trabajadores por invitar, arriba de la App ves **Tienes N empleados sin acceso al portal**, con cuántos ya tienen acceso. **Más información** abre **Activación de empleados**, que explica qué gana tu empresa. Con la **X** (**Ocultar por ahora**) lo escondes un tiempo. Si a todos los pendientes les falta el correo, el aviso cambia y el botón pasa a ser **Agregar correos**.
   </Step>
-  <Step title="Abre Trabajadores">
-    Haz clic en **Invitar empleados** en el aviso, o ve a **Configuración › Usuarios** y abre la pestaña **Trabajadores**. La tabla muestra, por cada persona, su **Acceso**: **Con acceso**, **Invitación pendiente**, **Acceso desactivado**, **Sin cuenta** o **Falta correo**.
+  <Step title="Invita a todos de una vez">
+    Haz clic en **Invitar empleados**. Se abre **Invita a tus empleados al portal**: los que tienen correo ya vienen marcados. Si a alguien le falta, escribe su correo en su fila y se marca solo. Haz clic en **Activar a todos** (o **Activar seleccionados**). El correo que escribes sirve solo para la invitación: no cambia la ficha del trabajador.
   </Step>
-  <Step title="Invita">
-    Haz clic en **Activar acceso (N)** para invitar a todos los que tienen correo. Para una sola persona, abre **Más acciones** en su fila y elige **Darle acceso al portal**.
+  <Step title="Revisa uno por uno (administradores)">
+    En **Configuración › Usuarios**, abre la pestaña **Trabajadores**. La columna **Acceso** muestra **Activo**, **Invitación pendiente**, **Desactivado** o **Sin cuenta**; si falta el correo, bajo el nombre dice **Falta correo**. Filtra con **Activos**, **Desvinculados** o **Todos**, con **Todos los accesos** o con **Buscar por nombre, RUT o correo…**. **Activar acceso (N)** abre el mismo diálogo de invitación.
   </Step>
 </Steps>
 
@@ -31,11 +31,18 @@ Quienes tienen un correo registrado reciben su invitación automáticamente y cr
 
 ## Trabajadores sin correo
 
-Se marcan como **Falta correo**. En su fila, elige **Agregarle un correo** para completar su ficha. También puedes escribirlo en el diálogo **Invita a tus empleados al portal**, donde aparece **Sin correo aún**.
+Aparecen con **Falta correo**. En su fila, abre **Más acciones** y elige **Agregarle un correo**: te lleva a su ficha en **Laboral**. O escríbelo directo en **Invita a tus empleados al portal**.
 
-## Quita o devuelve el acceso
+## Acciones de cada fila
 
-En **Más acciones** hay **Quitar acceso al portal** y, después, **Devolverle el acceso**. La ficha del trabajador no cambia. **Reenviarle la invitación** vuelve a mandarle el enlace.
+En **Más acciones** ves, según el caso:
+
+- **Darle acceso al portal**, para quien está **Sin cuenta**.
+- **Reenviarle la invitación**, que vuelve a mandarle el enlace.
+- **Quitar acceso al portal**: confirmas con **Quitar acceso**. Su ficha no cambia.
+- **Devolverle el acceso**, para quien está **Desactivado**. Recupera solo lo suyo, sin permisos de administración.
+- **Cambiar la cuenta vinculada**, para apuntar su ficha a otra cuenta.
+- **Gestionar su acceso en Mi equipo**, si la persona también administra la empresa.
 
 ## Problemas frecuentes
 
@@ -48,5 +55,8 @@ En **Más acciones** hay **Quitar acceso al portal** y, después, **Devolverle e
   </Accordion>
   <Accordion title="No se envió ninguna invitación">
     Puede que ya tuvieran acceso o que su ficha esté desvinculada.
+  </Accordion>
+  <Accordion title="Veo «Aún no hay nadie a quien invitar»">
+    A tus trabajadores les falta un correo. Agrégalo y podrás activarlos al instante.
   </Accordion>
 </AccordionGroup>

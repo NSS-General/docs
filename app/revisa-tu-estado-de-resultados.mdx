@@ -1,0 +1,56 @@
+---
+title: "Revisa tu estado de resultados"
+description: "Mira los ingresos, los costos y el resultado de tu empresa mes a mes, y abre los documentos que suman cada cifra."
+public: true
+icon: "chart-line"
+iconType: "light"
+keywords: ["estado de resultados", "resultado del período", "ingresos", "costos y gastos", "ganancia", "pérdida", "proforma", "pendiente", "margen bruto", "resultado operacional", "meses incompletos"]
+pantallas: ["/income-statement"]
+app_al: "2026-12-14"
+---
+
+Aquí ves cuánto ingresa, cuánto cuesta y cuánto queda en tu empresa, mes a mes.
+
+<Info>
+  La ven los usuarios con el permiso **Contabilidad**, y solo si NSS la activó para tu empresa. Si no aparece en **Finanzas**, puede faltarte el permiso (un administrador lo revisa en **Usuarios**) o NSS aún no la activa.
+</Info>
+
+<Steps>
+  <Step title="Ábrelo">
+    En el menú de la App, abre **Finanzas › Estado de resultados**. También llegas con **Ver estado de resultados**, en la tarjeta **Resultado Operacional** de **Inicio** y de **Finanzas › Resumen**.
+  </Step>
+  <Step title="Elige el período">
+    Arriba, abre el selector de meses: el primer clic marca el mes de partida y el segundo, el último. O usa **Últimos 6 meses**, **Este año** o **Año anterior**. Se abre con los últimos 6 meses; el máximo son 24 y no puedes pasar del mes actual.
+  </Step>
+  <Step title="Lee las tarjetas y la tabla">
+    **Ingresos del período**, **Costos y gastos** y **Resultado del período** suman los meses elegidos, con **Ganancia en el período** o **Pérdida en el período**. En la tabla, cada mes es una columna y el **Total** va al final. Los montos están en pesos chilenos y sin IVA. Las secciones (**Ingresos**, **Costos**, **Gastos** y otras) se pliegan con su flecha.
+  </Step>
+  <Step title="Abre una cifra">
+    Haz clic en un monto: un panel lista los documentos que lo suman, del más antiguo al más nuevo, con su **Total**. Si son muchos, usa **Cargar más**. Con el permiso **Conciliación**, el documento y su cliente o proveedor te llevan al Conciliador. Sin el permiso **Laboral** no se listan las liquidaciones, pero el total las incluye.
+  </Step>
+</Steps>
+
+Las cifras salen de tus ventas y compras del SII, tus boletas de honorarios, tus liquidaciones y lo que registras a mano en el Conciliador, como gastos, otros ingresos y ajustes.
+
+## Meses incompletos
+
+- **proforma**: es el mes en curso. Sus cifras cambian a medida que llegan documentos, y las tarjetas lo incluyen.
+- **pendiente**: aparece en las filas de sueldos de un mes cuyas liquidaciones aún no llegan.
+- **Sin datos del SII**, **Faltan ventas**, **Faltan compras** y **Faltan liquidaciones**: avisos bajo el nombre del mes. Mientras faltan datos, ese mes no se suma al **Total** ni a las tarjetas, salvo el mes en curso, y una línea bajo las tarjetas dice cuáles quedaron fuera. Los datos llegan en la siguiente sincronización diaria.
+
+## Problemas frecuentes
+
+<AccordionGroup>
+  <Accordion title="Dice «Sin movimientos en este período»">
+    No hay ventas, compras, liquidaciones ni movimientos registrados en esos meses. Prueba con otro período.
+  </Accordion>
+  <Accordion title="Dice «Todavía no tenemos los datos del SII de estos meses»">
+    Aparecerán cuando terminen de sincronizarse.
+  </Accordion>
+  <Accordion title="Dice «No pudimos cargar...»">
+    Inténtalo de nuevo más tarde. Si falla el panel de una cifra, haz clic en **Reintentar**.
+  </Accordion>
+  <Accordion title="Veo una fila Compras sin clasificar">
+    Son compras que todavía no tienen una cuenta asignada, y se muestran aparte hasta que la tengan. Pregúntale a tu equipo NSS.
+  </Accordion>
+</AccordionGroup>

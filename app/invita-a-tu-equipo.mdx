@@ -6,30 +6,29 @@ icon: "user-plus"
 iconType: "light"
 keywords: ["invitar usuarios", "usuarios", "permisos", "administrador", "mi equipo", "dar acceso", "quitar acceso", "invitación pendiente", "reenviar invitación"]
 pantallas: ["/users"]
-app_al: "2026-11-19"
+app_al: "2026-12-14"
 ---
 
 Aquí decides quién de tu empresa entra a la App y qué puede hacer en ella.
 
 <Info>
-  **Usuarios** la ven los administradores y las personas con el permiso **Usuarios**. Si no la ves en el menú, pide acceso a un administrador.
+  **Usuarios** la ven solo los administradores de tu empresa, es decir, quienes tienen el nivel **Administrador**. Gestionar usuarios es parte de ese nivel. Si no la ves en el menú, pide acceso a un administrador.
 </Info>
 
 <Steps>
   <Step title="Abre Usuarios">
-    En el menú de la App, abre **Configuración › Usuarios** y quédate en la pestaña **Mi equipo**. Ves a las personas de tu empresa con acceso a la App, con su **Estado**: **Activo**, **Invitación pendiente** o **Desactivado**.
+    En el menú de la App, abre **Configuración › Usuarios** y quédate en la pestaña **Mi equipo**. Ves a quienes administran la empresa o tienen algún permiso, con su **Estado**: **Activo**, **Invitación pendiente** o **Desactivado**. Puedes filtrar por estado y por permiso, o buscar con **Buscar usuarios…**. Los trabajadores que solo ven lo suyo están en la pestaña **Trabajadores**.
   </Step>
   <Step title="Invita a la persona">
-    Haz clic en **Invitar usuarios**. En **Emails** escribe uno o varios correos, separados con enter, coma o espacio.
+    Haz clic en **Invitar usuarios**. En **Emails** escribe uno o varios correos, separados con enter, coma o espacio. También puedes abrirlo desde **Atajos › Invitar usuario**.
   </Step>
   <Step title="Elige sus permisos">
     Marca lo que podrá hacer. Hay que elegir al menos un permiso.
 
-    - **Administrador**: acceso completo. Solo otro administrador puede dar este nivel.
-    - **Administración de la cuenta**: **Usuarios** y **Facturación**.
-    - **Módulos del portal**: **Contabilidad**, **Conciliación**, **Documentos**, **Laboral**, **Impuestos**, **Corporativo** y **Correspondencias**.
+    - **Nivel de acceso**: **Administrador**, con acceso completo a la plataforma, incluida la gestión de usuarios.
+    - **Módulos del portal**: **Contabilidad**, **Conciliación**, **Documentos**, **Laboral**, **Impuestos**, **Corporativo**, **Correspondencias** y **Facturación**.
 
-    **Seleccionar todo** marca de una vez los de cada grupo.
+    **Seleccionar todo** marca todos los módulos; **Quitar todo** los desmarca.
   </Step>
   <Step title="Envía la invitación">
     Haz clic en **Enviar invitaciones**. La persona queda con **Invitación pendiente** hasta que entre por primera vez.
@@ -42,9 +41,8 @@ En la fila de la persona, abre el menú de **Más acciones**:
 
 - **Editar sus permisos** abre **Editar Permisos**. Guarda con **Guardar cambios**.
 - **Reenviarle la invitación** aparece mientras está pendiente.
-- **Quitar acceso al portal** la deja **Desactivado** y deja de entrar de inmediato. No se borra: puedes usar **Devolver acceso al portal** cuando quieras.
-
-Arriba de la tabla puedes buscar a una persona.
+- **Vincularlo a un trabajador** relaciona su cuenta con su ficha de trabajador. La columna **Vínculo** dice **También trabajador** o **No vinculado**.
+- **Quitar acceso al portal** la deja **Desactivado** y deja de entrar de inmediato. No se borra: con **Devolver acceso al portal** eliges los permisos que tendrá y haces clic en **Reactivar usuario**.
 
 ## Problemas frecuentes
 
@@ -52,10 +50,13 @@ Arriba de la tabla puedes buscar a una persona.
   <Accordion title="Me dice que el correo ya pertenece a la organización">
     Esa persona ya está en tu empresa. Búscala en la tabla y usa **Editar sus permisos**.
   </Accordion>
-  <Accordion title="Las acciones de un administrador aparecen grises">
-    Solo un administrador puede modificar a otro administrador.
-  </Accordion>
   <Accordion title="No puedo quitarme el acceso a mí mismo">
+    La App no te deja quitar tu propio acceso: «No puedes quitarte el acceso a ti mismo».
+  </Accordion>
+  <Accordion title="No puedo quitarme el nivel de administrador">
     La empresa necesita al menos un administrador. Nombra a otro antes de quitarte este nivel.
+  </Accordion>
+  <Accordion title="Quiero que alguien deje de administrar pero siga viendo sus liquidaciones">
+    Si la persona también es trabajador y no tiene el nivel **Administrador**, usa **Quitar permisos (mantiene su acceso personal)**. Conserva su cuenta y lo suyo en **Mi información laboral**.
   </Accordion>
 </AccordionGroup>

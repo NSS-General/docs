@@ -6,7 +6,7 @@ icon: "building-columns"
 iconType: "light"
 keywords: ["conectar banco", "conectar vía nss", "banco de chile", "bice", "santander", "falabella", "itaú", "persona", "cuenta bancaria", "conciliador", "motor nss", "actualizar clave"]
 pantallas: ["/reconciliation/bank/accounts"]
-app_al: "2026-12-03"
+app_al: "2026-12-21"
 ---
 
 <video
@@ -29,6 +29,10 @@ Conecta tu banco directo con NSS: ingresas el RUT y la clave con que entras al b
 
 Si tu banco no está, revisa [Conecta tu banco con Fintoc](/app/conectar-banco-fintoc).
 
+<Info>
+  Lo hace cualquier usuario con el permiso **Conciliación**.
+</Info>
+
 <Steps>
   <Step title="Entra a Cuentas">
     En el menú de la App, abre **Finanzas › Bancos y movimientos** y haz clic en la pestaña **Cuentas**.
@@ -48,7 +52,7 @@ Si tu banco no está, revisa [Conecta tu banco con Fintoc](/app/conectar-banco-f
 La App entra al banco y trae el último año de movimientos. Puede tardar unos minutos y puedes cerrar la ventana mientras tanto. Al terminar ves **Listo** con las cuentas que se conectaron, y aparecen en **Cuentas** con el estado **Activo**.
 
 <Note>
-  Se agregan todas las cuentas de ese usuario en el banco. Después, los movimientos nuevos llegan solos en la siguiente sincronización diaria.
+  Se agregan todas las cuentas de ese usuario en el banco. Si alguna ya estaba conectada con Fintoc, pasa a esta conexión con sus movimientos y conciliaciones. Después, los movimientos nuevos llegan solos en la siguiente sincronización diaria. Si los necesitas antes, en **Cuentas** abre el menú **···** de la cuenta y elige **Sincronizar**: se actualizan todas las cuentas de esa conexión, en segundo plano.
 </Note>
 
 <Tip>
@@ -70,11 +74,25 @@ La App entra al banco y trae el último año de movimientos. Puede tardar unos m
   <Accordion title="Dice que el usuario no tiene acceso a esa empresa en el banco">
     El RUT de usuario no tiene permiso para esa empresa en tu banco. Revisa el **RUT de la empresa** o conéctate con un usuario que sí tenga acceso.
   </Accordion>
-  <Accordion title="Dice que otra empresa de NSS ya conectó esa empresa">
-    Esa cuenta ya está conectada en otra empresa de la App. Escríbele a tu equipo NSS desde **Configuración › Tu equipo NSS**.
+  <Accordion title="Dice que el RUT no es válido">
+    Revisa el **RUT de usuario** o el **RUT de la empresa**: la App avisa cuál de los dos no es válido.
+  </Accordion>
+  <Accordion title="Dice «Demasiados intentos en la última hora»">
+    Cada intento puede significar un ingreso al banco, y el banco puede bloquear tu clave si fallan varios. Por eso hay un límite de intentos por hora. Espera un rato y vuelve a intentarlo, con los datos bien revisados.
+  </Accordion>
+  <Accordion title="Dice que no se pudo entrar al banco o que no respondió">
+    Intenta de nuevo en un momento. Si sigue igual, escríbele a tu equipo NSS desde **Configuración › Tu equipo NSS**.
   </Accordion>
   <Accordion title="Cambié la clave de mi banco">
-    En **Cuentas**, abre el menú **···** de la cuenta y elige **Actualizar clave**. Ingresa la clave nueva: tus cuentas conservan sus movimientos.
+    En **Cuentas**, abre el menú **···** de la cuenta y elige **Actualizar clave**. Ingresa la clave nueva: tus cuentas conservan sus movimientos. Lo puede hacer cualquier usuario con el permiso **Conciliación**.
+  </Accordion>
+  <Accordion title="Veo el aviso «Un banco se desconectó» o la cuenta dice «Desconectada»">
+    El banco dejó de aceptar la clave y los movimientos de esa cuenta dejaron de actualizarse, aunque los que ya estaban se mantienen. El aviso aparece arriba en las pantallas de la App a quienes tienen el permiso **Conciliación**, y NSS también les escribe un correo con un enlace a **Cuentas**.
+
+    Haz clic en **Reconectar**, ya sea en el aviso o en la fila de la cuenta, e ingresa la clave nueva. Si no puedes hacerlo ahora, **Ocultar por ahora** esconde el aviso por un día.
+  </Accordion>
+  <Accordion title="Quiero dejar de usar una cuenta y volver a usarla después">
+    En **Cuentas**, abre el menú **···** de la cuenta y elige **Desactivar**. Mientras está desactivada ves **Inactivo**, sus movimientos se mantienen pero no se actualizan. Para volver a usarla, elige **Reactivar** en el mismo menú.
   </Accordion>
 </AccordionGroup>
 

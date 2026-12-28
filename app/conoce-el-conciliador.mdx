@@ -6,6 +6,7 @@ icon: "compass"
 iconType: "light"
 keywords: ["conciliador", "conciliación bancaria", "finanzas", "resumen", "bancos y movimientos", "movimientos", "cuentas por cobrar", "cuentas por pagar", "otros ingresos", "gastos", "registro de ventas", "registro de compras", "contabilidad", "reportes", "informes contables"]
 pantallas: ["/reconciliation", "/reconciliation/bank/movements", "/reconciliation/bank/accounts", "/reconciliation/inflows/sales", "/reconciliation/inflows/other-incomes", "/reconciliation/outflows/purchases", "/reconciliation/outflows/expenses", "/accounting/reports", "/accounting/reports/:id"]
+app_al: "2026-12-21"
 ---
 
 <video
@@ -21,13 +22,17 @@ pantallas: ["/reconciliation", "/reconciliation/bank/movements", "/reconciliatio
 
 El Conciliador cruza los movimientos de tu banco con tus facturas, gastos e ingresos. Lo encuentras en el grupo **Finanzas** del menú de la App, con una fila para cada parte.
 
+<Info>
+  Lo ven los usuarios con el permiso **Conciliación**.
+</Info>
+
 | Ventana | Qué encuentras |
 | --- | --- |
 | Resumen | El resumen de tu empresa: el saldo de tu cuenta corriente, lo que tienes por cobrar y por pagar, cuántos días tardan tus clientes en pagarte, tus ingresos y egresos, el resultado operacional, el flujo de caja y quiénes te deben. |
 | Bancos y movimientos › Movimientos | Cada cargo y abono de tus cuentas, con su estado de conciliación. |
 | Bancos y movimientos › Cuentas | Tus cuentas conectadas, con su saldo y su última sincronización. Desde aquí conectas tu banco. |
-| Cuentas por cobrar › Registro de Ventas | Las facturas que emites, tal como están en el SII, y cuáles ya se pagaron en tu banco. |
-| Cuentas por cobrar › Otros Ingresos | Los ingresos que no vienen de una factura de venta, con su respaldo. |
+| Cuentas por cobrar › Registro de Ventas | Las facturas y boletas que emites, tal como están en el SII, y cuáles ya se pagaron en tu banco. |
+| Cuentas por cobrar › Otros Ingresos | Los ingresos que no vienen de una factura de venta, como intereses, reembolsos, aportes o invoices internacionales, con su respaldo. |
 | Cuentas por pagar › Registro de Compras | Las facturas de tus proveedores, tal como están en el SII, y cuáles ya pagaste. |
 | Cuentas por pagar › Gastos | Tus pagos sin factura, como compras con boleta o voucher, con su respaldo. |
 
@@ -38,18 +43,29 @@ Cada movimiento y cada documento muestra su estado:
 - **Conciliado**: ya está cruzado con lo que lo paga o lo cobra.
 - **Conciliar**: todavía no tiene nada asociado.
 - **Parcial**: está cruzado solo en parte; debajo ves el saldo pendiente.
+- **Antes del inicio**: vencía antes de la fecha en que empezaste a conciliar. No cuenta como pendiente, pero igual puedes conciliarlo.
+
+Si tu empresa tiene una fecha de inicio de conciliación, ves «Conciliando desde el…» bajo los totales de lo pendiente y al pasar el cursor por el porcentaje conciliado, y la pestaña **Antes del inicio** en **Movimientos** y en los cuatro registros.
 
 <Tip>
-  Arriba a la derecha, junto a la campana, ves cuánto llevas conciliado este mes.
+  Arriba a la derecha, junto a la campana, ves el porcentaje que llevas conciliado este mes. Si el mes aún no tiene movimientos, muestra el total. En pantallas angostas no aparece.
 </Tip>
 
 <Note>
   En Resumen, la proyección del flujo de caja está en beta: estima los próximos tres meses con lo que tienes por cobrar y por pagar, según su fecha de vencimiento.
 </Note>
 
+Si NSS activó el **Estado de resultados** para tu empresa y tienes el permiso **Contabilidad**, lo ves como una fila más de **Finanzas**, y desde la tarjeta **Resultado Operacional** de Resumen llegas con **Ver estado de resultados**. Lo explica [Revisa tu estado de resultados](/app/revisa-tu-estado-de-resultados).
+
 ## Reportes
 
+<Info>
+  Los ven los usuarios con el permiso **Contabilidad**.
+</Info>
+
 En **Gestión › Contabilidad**, NSS sube cada mes tus informes contables. Elige el año, abre el mes y descarga los documentos. El informe más reciente aparece destacado con la etiqueta **Nuevo**.
+
+Los informes que NSS sube por tipo llevan su nombre en el idioma en que usas la App, seguido del año, el mes y el nombre de tu empresa. Por ejemplo, en español: Balance Anual, Balance Mensual, Balance de Comprobación, Estado de Resultados, Estado de Resultados Comparativo o Libro Mayor.
 
 ## Sigue con
 

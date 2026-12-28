@@ -4,8 +4,9 @@ description: "Sube la boleta o el voucher de una compra en Gastos y la App compl
 public: true
 icon: "receipt"
 iconType: "light"
-keywords: ["boleta", "voucher", "gasto", "gastos", "nuevo gasto", "respaldo", "conciliador", "pago sin factura"]
+keywords: ["boleta", "voucher", "gasto", "gastos", "agregar gasto", "respaldo", "conciliador", "pago sin factura"]
 pantallas: ["/reconciliation/outflows/expenses"]
+app_al: "2026-12-21"
 ---
 
 <video
@@ -33,7 +34,11 @@ Cuando pagas algo sin factura, como una compra con boleta o con voucher, regíst
   </Step>
 </Steps>
 
-Listo: el gasto queda en la tabla con su boleta adjunta. El Conciliador lo sugiere para el cargo de tu banco con el mismo monto.
+Listo: el gasto queda en la tabla con su boleta adjunta y la descripción debajo del proveedor. El Conciliador lo sugiere para el cargo de tu banco con el mismo monto.
+
+<Tip>
+  No hace falta pasar por Gastos. El botón **Agregar gasto** también está en **Bancos y movimientos** y en **Registro de Compras**, y en el menú **Atajos**, arriba a la derecha (o con la tecla A). Y si ya estás conciliando un cargo, abre la pestaña **Gastos** del panel y usa **Boleta, invoice o comprobante**: el gasto nuevo parte con la fecha y el monto del movimiento y se agrega solo a la conciliación. Lo explica [Concilia a mano](/app/concilia-a-mano).
+</Tip>
 
 <Note>
   Las facturas chilenas llegan solas desde el SII al Registro de Compras: no hace falta subirlas. Si la App no logra leer el documento, te avisa y puedes completar los campos a mano.
@@ -52,8 +57,11 @@ Listo: el gasto queda en la tabla con su boleta adjunta. El Conciliador lo sugie
   <Accordion title="¿Puedo registrar un gasto sin subir un archivo?">
     Sí. En el diálogo, haz clic en **Ingresar manualmente** y completa los campos tú.
   </Accordion>
+  <Accordion title="¿Puedo registrar un gasto en otra moneda?">
+    Sí. Junto al monto, elige la moneda: CLP, USD, EUR, PLN o MXN. En la tabla ves el monto en esa moneda y, debajo, su equivalente en pesos.
+  </Accordion>
   <Accordion title="Me equivoqué en un gasto">
-    Mientras el gasto no esté conciliado, puedes editarlo con el lápiz o eliminarlo con el basurero, en la columna **Acciones**.
+    Mientras el gasto no tenga nada conciliado, puedes editarlo con el lápiz o eliminarlo con el basurero, en la columna **Acciones**. Si ya está conciliado o parcial, desconcílialo primero desde **Bancos y movimientos**.
   </Accordion>
   <Accordion title="¿Hay otra forma de respaldar un pago?">
     Sí. También puedes dejar la boleta en el mismo movimiento del banco: en **Bancos y movimientos**, abre **Comentarios** al final de la fila, adjunta el archivo y escribe qué compraste.

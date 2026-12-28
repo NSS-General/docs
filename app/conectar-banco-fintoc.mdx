@@ -6,6 +6,7 @@ icon: "landmark"
 iconType: "light"
 keywords: ["fintoc", "conectar banco", "cuenta bancaria", "conciliador", "fintoc empresa", "fintoc persona", "sincronizar", "bci", "bancoestado", "scotiabank", "itaú"]
 pantallas: ["/reconciliation/bank/accounts"]
+app_al: "2026-12-21"
 ---
 
 <video
@@ -20,6 +21,10 @@ pantallas: ["/reconciliation/bank/accounts"]
 </video>
 
 Cuando conectas tu banco, los movimientos de tu cuenta llegan solos al Conciliador. Primero revisa si tu banco se conecta [vía NSS](/app/conecta-tu-banco-via-nss): Banco de Chile, BICE y Santander para cuentas de empresa, y Banco Falabella e Itaú para cuentas de una persona. En cualquier otro caso, la conexión se hace con Fintoc, en tres pasos.
+
+<Info>
+  Lo hace cualquier usuario con el permiso **Conciliación**.
+</Info>
 
 <Steps>
   <Step title="Entra a Cuentas">
@@ -59,10 +64,18 @@ Listo: la cuenta aparece en **Cuentas** con el estado **Activo** y su saldo. Sus
     La primera sincronización puede tardar. Para pedirla de inmediato, en **Cuentas** abre el menú **···** de la cuenta y elige **Sincronizar**. Los movimientos se actualizan en segundo plano.
   </Accordion>
   <Accordion title="Aparece el aviso de que una conexión bancaria se desconectó">
-    Tu banco pide volver a ingresar la clave. Haz clic en **Reconectar** en la fila de la cuenta y vuelve a ingresar tus datos en Fintoc.
+    Tu banco pide volver a ingresar la clave y los movimientos de esa cuenta dejaron de actualizarse. En **Cuentas** la cuenta dice **Desconectada**. Haz clic en **Reconectar**, en el aviso de arriba o en la fila de la cuenta, y vuelve a ingresar tus datos en Fintoc. Al terminar ves «Banco reconectado» y los movimientos se actualizan en breve.
+
+    El aviso lo ven las personas con el permiso **Conciliación**, y NSS también les escribe un correo con un enlace a **Cuentas**.
+  </Accordion>
+  <Accordion title="Dice que el acceso bancario ya está conectado en otra empresa">
+    Ese acceso al banco ya alimenta a otra empresa de la App. Elimina sus cuentas allá para conectarlo aquí.
+  </Accordion>
+  <Accordion title="Dice que el widget de conexión bancaria no está disponible">
+    Recarga la página e inténtalo de nuevo.
   </Accordion>
   <Accordion title="Desactivé una cuenta y quiero volver a usarla">
-    En **Cuentas**, abre el menú **···** de la cuenta y elige **Reactivar**. La cuenta vuelve a sincronizarse. Mientras está desactivada, sus movimientos se mantienen pero no se actualizan.
+    En **Cuentas**, abre el menú **···** de la cuenta y elige **Reactivar**. La cuenta vuelve a sincronizarse. Mientras está desactivada ves **Inactivo**, y sus movimientos se mantienen pero no se actualizan.
   </Accordion>
 </AccordionGroup>
 

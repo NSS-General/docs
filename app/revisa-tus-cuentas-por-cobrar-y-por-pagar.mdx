@@ -4,9 +4,9 @@ description: "Mira tus facturas de venta y de compra, filtra por estado y concil
 public: true
 icon: "arrow-right-arrow-left"
 iconType: "light"
-keywords: ["cuentas por cobrar", "cuentas por pagar", "registro de ventas", "registro de compras", "otros ingresos", "facturas", "no conciliados", "conciliado", "parcial", "anulada", "total no conciliado"]
+keywords: ["cuentas por cobrar", "cuentas por pagar", "registro de ventas", "registro de compras", "otros ingresos", "facturas", "no conciliados", "conciliado", "parcial", "anulada", "no incluido", "no incluir"]
 pantallas: ["/reconciliation/inflows/sales", "/reconciliation/outflows/purchases", "/reconciliation/inflows/other-incomes"]
-app_al: "2026-11-19"
+app_al: "2026-12-22"
 ---
 
 Aquí ves lo que te deben y lo que debes, y qué facturas ya tienen su pago en el banco.
@@ -23,29 +23,36 @@ Aquí ves lo que te deben y lo que debes, y qué facturas ya tienen su pago en e
     Usa las pestañas de arriba. En Cuentas por cobrar, haz clic en **Otros Ingresos** (y en **Registro de Ventas** para volver). En Cuentas por pagar, haz clic en **Gastos** (y en **Registro de Compras** para volver).
   </Step>
   <Step title="Filtra por estado">
-    Arriba de la tabla hay pestañas: **Todos**, **Conciliados**, **Pendientes**, **Parciales** y **No Conciliados**. Se abre en **No Conciliados**, que junta **Pendientes** y **Parciales**. La tarjeta suma lo que falta y dice **Total ventas no conciliadas**, **Total compras no conciliadas**, **Total otros ingresos no conciliados** o **Total gastos no conciliados**, según el registro; en las facturas incluye IVA. También puedes usar **Filtrar** o buscar por nombre, RUT, folio o monto exacto.
+    Arriba de la tabla hay pestañas: **Todos**, **Conciliados**, **Pendientes**, **Parciales** y **No Conciliados**. Se abre en **No Conciliados**, que junta **Pendientes** y **Parciales**. La tarjeta suma lo que falta y dice **Total ventas no conciliadas**, **Total compras no conciliadas**, **Total otros ingresos no conciliados** o **Total gastos no conciliados**, según el registro; en las facturas incluye IVA. Si tu empresa tiene una fecha de inicio de conciliación, ves además la pestaña **Antes del inicio**. En **Registro de Compras** está también **No incluidos**. Puedes usar **Filtrar** o buscar por nombre, RUT, folio o monto exacto.
   </Step>
   <Step title="Mira el estado de cada documento">
     - **Conciliado**: ya está cruzado con un movimiento del banco.
     - **Conciliar**: todavía no tiene nada asociado. Haz clic para elegir el movimiento.
     - **Parcial**: está cruzado en parte; debajo ves el monto pendiente.
     - **Anulada**: el documento fue anulado y no se concilia.
+    - **Antes del inicio**: vencía antes de la fecha en que empezaste a conciliar. No cuenta como pendiente, pero igual puedes conciliarlo.
+    - **No incluido**: solo en **Registro de Compras**. Alguien marcó esa compra para dejarla fuera, o no está incluida en tu registro de compras del SII. No cuenta como pendiente.
   </Step>
 </Steps>
 
-Cada fila del registro trae **Fecha**, **Tipo**, **Folio**, **Cliente** o **Proveedor**, **Monto** y **Estado**. Las facturas llegan solas, tal como están en el SII.
+Cada fila del registro trae **Fecha**, **Tipo**, **Folio**, **Cliente** o **Proveedor**, **Monto** y **Estado**. Las facturas y boletas que emites llegan solas al Registro de Ventas, y las que recibes al Registro de Compras, tal como están en el SII: no hace falta subirlas.
 
-**Otros Ingresos** es lo que no viene de una factura de venta. Agrégalo con **Nuevo Ingreso** y sube su respaldo. Mientras un ingreso esté pendiente puedes editarlo o eliminarlo. Para los **Gastos**, mira [Respalda un pago sin factura](/app/respaldar-pago-sin-factura).
+**Otros Ingresos** es lo que no viene de una factura de venta, como intereses, reembolsos, aportes o invoices internacionales. Agrégalo con **Agregar otro ingreso**, en el **Registro de Ventas**, o con **Nuevo Ingreso**, en **Otros Ingresos**, y sube su respaldo: la App lee el documento y completa los datos. Si no tienes archivo, haz clic en **Ingresar manualmente**. Mientras un ingreso esté pendiente puedes editarlo o eliminarlo. Para los **Gastos**, mira [Respalda un pago sin factura](/app/respaldar-pago-sin-factura).
 
 Para elegir el movimiento paso a paso, ve a [Concilia a mano](/app/concilia-a-mano).
 
 ## Problemas frecuentes
 
 <AccordionGroup>
+  <Accordion title="Una compra no corresponde a mi empresa">
+    En **Registro de Compras**, abre el menú de tres puntos de su fila y elige **Marcar como no incluido**. La compra deja de contar como pendiente y sale de tu estado de resultados. Es una marca de la App: no cambia nada en el SII. Solo se puede con una compra que no tenga nada conciliado.
+
+    Si te equivocaste, abre el mismo menú y elige **Volver a incluir**.
+  </Accordion>
   <Accordion title="Dice «No hay documentos aún»">
     El registro todavía no tiene facturas. Con una pestaña elegida dice «No hay documentos con este estado»: haz clic en **Todos**.
   </Accordion>
   <Accordion title="No puedo editar un ingreso">
-    Un ingreso conciliado no se edita ni se elimina. Desconcílialo primero desde **Bancos y movimientos**.
+    Un ingreso conciliado o parcial no se edita ni se elimina. Desconcílialo primero desde **Bancos y movimientos**.
   </Accordion>
 </AccordionGroup>

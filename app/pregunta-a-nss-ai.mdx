@@ -6,18 +6,18 @@ icon: "sparkles"
 iconType: "light"
 keywords: ["nss ai", "asistente", "preguntas", "inteligencia artificial", "fuentes", "historial", "nss ai engine", "normativa", "chat"]
 pantallas: ["/assistant/:conversationId?"]
-app_al: "2026-11-19"
+app_al: "2026-12-14"
 ---
 
 NSS AI responde preguntas sobre tu empresa usando sus registros en la App. Cada respuesta trae sus fuentes.
 
 <Info>
-  Lo usan tanto el equipo de la empresa como los trabajadores con acceso a la App. Un trabajador ve preguntas sobre su sueldo, sus vacaciones y sus descuentos. En una empresa, las preguntas de ejemplo dependen de tus permisos: por ejemplo, las de impuestos requieren **Impuestos**.
+  Lo usan tanto el equipo de la empresa como los trabajadores con acceso a la App. Un trabajador ve preguntas sobre su sueldo, sus vacaciones y sus descuentos. En una empresa, las preguntas de ejemplo dependen de tus permisos: las de finanzas, conciliación y cobros requieren **Conciliación**; las de impuestos, **Impuestos**; y las de remuneraciones, **Laboral**.
 </Info>
 
 <Steps>
   <Step title="Ábrelo">
-    Haz clic en **NSS AI**, arriba a la derecha en el encabezado, o usa Cmd+J (Ctrl+J en Windows). Se abre un panel a la derecha y la página que estabas viendo sigue ahí. Con **Abrir en pantalla completa** pasas a la pantalla propia, también en **NSS AI** del menú.
+    Haz clic en **NSS AI**, en el encabezado junto al buscador, o usa Cmd+J (Ctrl+J en Windows). Se abre un panel a la derecha y la página que estabas viendo sigue ahí. Con **Abrir en pantalla completa** pasas a la pantalla propia.
   </Step>
   <Step title="Pregunta">
     Escribe tu pregunta o elige un ejemplo. La App sugiere uno por tema:
@@ -29,9 +29,11 @@ NSS AI responde preguntas sobre tu empresa usando sus registros en la App. Cada 
     - **Remuneraciones**: ¿A cuánto suman las remuneraciones del mes?
   </Step>
   <Step title="Revisa las fuentes">
-    Haz clic en **Fuentes** para ver los datos que usó NSS AI. **Ver en la app** te lleva a ese dato. Si la respuesta trae una tabla, puedes bajarla con **Descargar en CSV** o **Descargar en Excel**.
+    Haz clic en el botón **Fuentes**, que trae el número de fuentes, para ver los datos que usó NSS AI. **Ver en la app** te lleva a ese dato. Si la respuesta trae una tabla, puedes bajarla con **Descargar en CSV** o **Descargar en Excel**. El ícono **Copiar**, bajo la respuesta, copia su texto.
   </Step>
 </Steps>
+
+Si NSS activó el **Estado de resultados** para tu empresa, NSS AI toma de ahí los ingresos y egresos de cada mes. De un mes con datos incompletos te avisa que no tiene sus cifras.
 
 ## NSS AI Engine
 
@@ -51,6 +53,9 @@ Las preguntas tienen un tope mensual por empresa. En el menú de tu usuario, la 
 
 <AccordionGroup>
   <Accordion title="NSS AI me dice que se alcanzó el límite mensual">
-    Se acabaron las preguntas del mes. NSS AI te responde con el día en que el límite se reinicia. Si necesitas más, contacta a tu equipo NSS.
+    Se acabaron las preguntas del mes, las de tu empresa o las de tu usuario, según el aviso. NSS AI te responde con el día en que el límite se reinicia. Si necesitas más, contacta a tu equipo NSS.
+  </Accordion>
+  <Accordion title="Me dice «No se pudo copiar»">
+    Selecciona el texto de la respuesta y cópialo a mano.
   </Accordion>
 </AccordionGroup>

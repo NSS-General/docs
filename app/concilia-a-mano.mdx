@@ -6,6 +6,7 @@ icon: "hand"
 iconType: "light"
 keywords: ["conciliar", "conciliación manual", "guardar conciliación", "conciliar parcialmente", "saldo por asignar", "conciliador", "movimientos"]
 pantallas: ["/reconciliation/bank/movements"]
+app_al: "2026-12-14"
 ---
 
 <video
@@ -28,12 +29,16 @@ Cuando un movimiento no tiene sugerencias, o quieres elegir tú con qué se conc
   <Step title="Agrega lo que paga">
     A la derecha, busca el documento en las pestañas: **Sugeridos**, **Documentos SII**, **Impuestos**, **RR.HH.**, **Gastos**, **Otros Ingresos** o **Movimientos**. Puedes buscar por texto o por el monto exacto.
 
-    Haz clic en **+** para agregarlo. Si un pago cubre varios documentos, agrega todos los que correspondan.
+    Haz clic en **+** para agregarlo. Si un pago cubre varios documentos, agrega todos los que correspondan. Si el documento tiene más saldo del que le queda al movimiento, el botón dice «Abonar» con el monto que se agrega, y debajo ves el **Saldo pendiente** del documento.
   </Step>
   <Step title="Guarda">
     Cuando el **Saldo por asignar** llega a $0, haz clic en **Guardar conciliación**. El panel pasa solo al siguiente movimiento por conciliar.
   </Step>
 </Steps>
+
+Si el pago no tiene factura, no hace falta salir del panel. En la pestaña **Gastos** haz clic en **Boleta, invoice o comprobante**; en **Otros Ingresos**, en **Nuevo Ingreso**. El formulario parte con la fecha y el monto del movimiento, y al crearlo se agrega solo a la conciliación. Si el movimiento ya no tiene saldo, el registro queda creado pero sin agregar, y la App te avisa.
+
+Si el pago difiere por tipo de cambio o por intereses, usa **Agregar ajuste**: elige **Diferencia de tipo de cambio** o **Intereses**. Con ajustes, los documentos más los ajustes tienen que igualar el monto del movimiento.
 
 Si lo que agregas no cubre todo el movimiento, haz clic en **Conciliar parcialmente**: el movimiento queda **Parcial** y ves el saldo pendiente para conciliarlo después.
 

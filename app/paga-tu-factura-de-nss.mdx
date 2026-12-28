@@ -6,7 +6,7 @@ icon: "credit-card"
 iconType: "light"
 keywords: ["pagar factura", "pagos a nss", "facturas nss", "pagar deuda", "tarjeta de crédito", "webpay", "getnet", "transferencia bancaria", "planes", "cobros"]
 pantallas: ["/billing", "/billing/plans"]
-app_al: "2026-11-19"
+app_al: "2026-12-22"
 ---
 
 Aquí pagas las facturas que NSS te emite por sus servicios.
@@ -20,17 +20,17 @@ Aquí pagas las facturas que NSS te emite por sus servicios.
     En el menú de la App, abre **Configuración › Pagos a NSS**. La pantalla se titula **Facturación** y tiene dos pestañas: **Facturas** y **Planes**. Arriba, **Total Pendiente** te dice cuántas facturas tienes por pagar.
   </Step>
   <Step title="Elige qué pagar">
-    Para pagar todo, haz clic en **Pagar deuda total →**. Para pagar una factura, búscala en la tabla (el filtro **Pendientes** ayuda) y haz clic en **Pagar** en su fila.
+    Para pagar todo, haz clic en **Pagar deuda total →**. Para pagar una factura, búscala en la tabla (el filtro **Pendientes** o **Buscar facturas…** ayudan) y haz clic en **Pagar** en su fila. En **Estado** ves si está **Pendiente**, **Pagada**, **Vencida** o **Cancelada**.
   </Step>
   <Step title="Elige el método de pago">
     Se abre el diálogo con el total en CLP y tres pestañas:
 
     - **Tarjeta de Crédito**: **Tarjeta de crédito y débito** sirve para tarjetas chilenas y extranjeras. **Webpay Transbank** es para tarjetas nacionales, incluida Redcompra.
-    - **Transferencia Bancaria**: ves las cuentas de NSS. Copia los datos con el ícono de copiar.
+    - **Transferencia Bancaria**: ves las cuentas de NSS. El ícono de copiar de cada tarjeta copia todos sus datos; al pasar el cursor por una línea, copias solo esa.
     - **Cripto**: ves las wallets de NSS.
   </Step>
   <Step title="Completa el pago">
-    Con tarjeta, se abre la ventana segura del procesador. Al terminar vuelves a la App y ves **Pago aprobado**, con el **Detalle del pago**. Haz clic en **Continuar**: la factura queda como **Pagada** al instante. Con transferencia o cripto no avisas el pago en la App: la factura pasa a **Pagada** cuando NSS lo registra, en la siguiente sincronización diaria.
+    Con tarjeta, la App te lleva a la página segura del procesador. Al terminar vuelves a la App y ves **Pago aprobado**, con el **Detalle del pago**. Haz clic en **Continuar**: la factura queda como **Pagada** al instante. Con transferencia o cripto no avisas el pago en la App: la factura pasa a **Pagada** cuando NSS lo registra, en la siguiente sincronización diaria.
   </Step>
 </Steps>
 
@@ -51,10 +51,19 @@ En la pestaña **Planes** ves los servicios a los que estás suscrito, con su fr
   <Accordion title="Mi pago apareció como rechazado">
     En **Pago rechazado** no se hace ningún cobro. El motivo que informa el procesador aparece bajo el título. Haz clic en **Reintentar** para elegir el método otra vez.
   </Accordion>
+  <Accordion title="Veo Pago anulado">
+    El cobro fue revertido y las facturas siguen pendientes. Haz clic en **Reintentar** para pagar otra vez.
+  </Accordion>
   <Accordion title="Veo Pago en proceso">
     Estamos confirmando el resultado con Getnet. Te avisaremos apenas se resuelva.
   </Accordion>
+  <Accordion title="Me dice «No se pudo copiar»">
+    Selecciona el texto y cópialo a mano.
+  </Accordion>
+  <Accordion title="Una factura dice «Facturado a» y otro nombre">
+    Está emitida a nombre de otra empresa, por ejemplo tu matriz en el extranjero, y la ves aquí porque está asociada a la tuya.
+  </Accordion>
   <Accordion title="Mi empresa se factura en otra moneda">
-    La App muestra también el monto en CLP, convertido al tipo de cambio de la fecha de la factura. Las tarjetas se cobran en CLP y, si la tarjeta es extranjera, tu banco convierte.
+    Por ejemplo, en dólares. La App muestra también el monto en CLP, convertido al tipo de cambio de la fecha de la factura. Las tarjetas se cobran en CLP y, si la tarjeta es extranjera, tu banco convierte.
   </Accordion>
 </AccordionGroup>

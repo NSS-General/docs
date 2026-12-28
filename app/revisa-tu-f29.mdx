@@ -6,7 +6,7 @@ icon: "file-invoice"
 iconType: "light"
 keywords: ["f29", "formulario 29", "declaración mensual", "impuestos mensuales", "iva", "ppm", "certificado de declaración", "estado de la declaración", "composición f29"]
 pantallas: ["/tax/monthly/f29", "/tax/monthly"]
-app_al: "2026-11-19"
+app_al: "2026-12-21"
 ---
 
 Aquí sigues tu Formulario 29 (F29) mes a mes: en qué etapa está, cuánto hay que pagar y de qué se compone.
@@ -20,7 +20,7 @@ Aquí sigues tu Formulario 29 (F29) mes a mes: en qué etapa está, cuánto hay 
     En el menú de la App, abre **Gestión › Impuestos**. Se abre en la pestaña **Mensual**, en **Formulario 29**. Arriba ves **Impuestos Mensuales Totales** y **Fechas Clave**, con lo que viene este mes.
   </Step>
   <Step title="Lee el estado de la declaración">
-    En **Estado Declaración F29** ves una insignia (**Pendiente**, **Procesando**, **Aceptada** u **Observada**) y las etapas con una marca en las que ya pasaron:
+    En **Estado Declaración F29** ves una insignia (**Pendiente**, **Procesando**, **Aceptada** u **Observada**) y las etapas con una marca en las que ya pasaron. Si tu empresa tiene activa la integración con el SII, un F29 que aún no se declara dice **Por declarar** y, pasada su fecha de vencimiento, **Vencido**. Cuando la App conoce el día del pago, la insignia **Aceptada** lleva un ícono de calendario y, al pasar el cursor, dice **Pagado el** con la fecha.
 
     - **Estamos preparando tus impuestos**: te avisamos por email.
     - **Paga tu F29**: la App muestra el monto y hasta cuándo pagar. Si no hay nada que pagar, dice **Esta declaración no requiere pago**.
@@ -31,9 +31,11 @@ Aquí sigues tu Formulario 29 (F29) mes a mes: en qué etapa está, cuánto hay 
     **Composición F29** es un gráfico de los últimos meses con sus partes: IVA, PPM, retención de boletas, IUSC, otros y multas.
   </Step>
   <Step title="Descarga tus documentos">
-    En la tabla **Detalle Mensual F29** hay una fila por mes, con el total, el estado y cada componente. En la columna **Descarga**, haz clic en **Descargas** y elige **Certificado de Declaración** o **Formulario Tributario Simplificado**.
+    En la tabla **Detalle Mensual F29** hay una fila por mes, con el total, el estado y cada componente. En la columna **Descarga**, haz clic en **Descargas** y elige **Certificado de Declaración** o **Formulario Tributario Simplificado**. El archivo baja con un nombre que dice qué es, de qué período y de qué empresa.
   </Step>
 </Steps>
+
+Cuando la App ve que el pago de un impuesto se confirmó, manda un correo a las personas de tu empresa con el permiso **Impuestos**, administradores incluidos.
 
 Las pestañas **Previred** y **Formulario 50** están al lado de **Formulario 29**, bajo **Declaraciones**.
 
@@ -42,6 +44,9 @@ Las pestañas **Previred** y **Formulario 50** están al lado de **Formulario 29
 <AccordionGroup>
   <Accordion title="Dice «No hay declaración F29 disponible para este período»">
     Aún no hay una declaración cargada para ese mes. Si tienes dudas, escríbenos desde **Contáctanos**.
+  </Accordion>
+  <Accordion title="No veo meses anteriores a la constitución de mi empresa">
+    La App no crea impuestos mensuales de meses previos a la constitución de la empresa, así que el historial parte desde ahí.
   </Accordion>
   <Accordion title="El botón Descargas está apagado">
     El certificado o el formulario de ese mes todavía no está cargado. Un documento apagado dentro del menú significa lo mismo.

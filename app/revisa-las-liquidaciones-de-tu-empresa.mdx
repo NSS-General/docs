@@ -6,7 +6,7 @@ icon: "table-list"
 iconType: "light"
 keywords: ["liquidaciones", "liquidaciones de sueldo", "laboral", "costo empresa", "conciliación de sueldos", "descargar liquidaciones", "exportar liquidaciones", "payroll"]
 pantallas: ["/hr/pay-stubs"]
-app_al: "2026-11-19"
+app_al: "2026-12-21"
 ---
 
 Aquí ves, en una sola tabla, las liquidaciones de todo tu equipo y cuánto le cuestan a la empresa.
@@ -26,10 +26,10 @@ Aquí ves, en una sola tabla, las liquidaciones de todo tu equipo y cuánto le c
     Cada fila es un trabajador en un mes. Las columnas muestran **Bruto**, **Leyes soc. (trab.)**, **Leyes soc. (empl.)**, **Impuesto**, **Otros**, **Total descuentos**, **Líquido** y **Costo empresa**. Pasa el cursor por un título para ver qué incluye. Abajo, **Total** suma lo filtrado. Haz clic en un nombre para abrir la ficha del trabajador, o en la fila para ver esa liquidación.
   </Step>
   <Step title="Revisa la conciliación">
-    La columna **Conciliación** dice **Pendiente**, **Parcial** o **Conciliada**. Haz clic en la insignia para ver el **Líquido**, lo **Conciliado**, lo **Pendiente** y los **Movimientos vinculados**. Si hay **Sugerencias**, cada una trae su **% coincidencia** y un botón **Aprobar**. Para abrir este detalle y aprobar necesitas, además de **Laboral**, el permiso **Conciliación**.
+    La columna **Conciliación** dice **Pendiente**, **Parcial** o **Conciliada**. Si tu empresa tiene una fecha de inicio de conciliación, una liquidación anterior a ella dice **Antes del inicio** en vez de **Pendiente**. Haz clic en la insignia para ver el **Líquido**, lo **Conciliado**, lo **Pendiente** y los **Movimientos vinculados**. Si hay **Sugerencias**, cada una trae su **% coincidencia** y un botón **Aprobar**. Si no hay ni movimientos ni sugerencias, el cuadro dice **Sin sugerencias ni movimientos vinculados.** Para abrir este detalle y aprobar necesitas, además de **Laboral**, el permiso **Conciliación**.
   </Step>
   <Step title="Descarga">
-    Al final de cada fila descargas esa liquidación en PDF. Arriba, **Exportar** baja lo filtrado en **CSV** o **Excel (.xlsx)**, y **Descargar PDFs (ZIP)** baja todos los PDF juntos.
+    Al final de cada fila, haz clic en **Descargas** y elige **Descargar liquidación** para bajar ese PDF. Arriba, **Exportar** baja lo filtrado en **CSV** o **Excel (.xlsx)**, y **Descargar PDFs (ZIP)** baja todos los PDF juntos. Cada archivo lleva un nombre que dice qué es, el mes y el trabajador, o el rango que filtraste.
   </Step>
 </Steps>
 
@@ -44,8 +44,5 @@ Aquí ves, en una sola tabla, las liquidaciones de todo tu equipo y cuánto le c
   </Accordion>
   <Accordion title="Un mes aparece con la insignia En proceso">
     Ese mes aún no cierra y sus montos pueden cambiar. Pasa el cursor por la insignia para ver hasta cuándo.
-  </Accordion>
-  <Accordion title="En Resumen veo «Ir a Payroll Run»">
-    Ese botón abre una pantalla que dice «Payroll Run llegará pronto». Todavía no hay nada que hacer ahí.
   </Accordion>
 </AccordionGroup>
